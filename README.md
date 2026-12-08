@@ -1,14 +1,19 @@
 # Piazza Assignment
 
-Advanced Cloud Computing coursework: a discussion platform backend built with
-FastAPI, Pydantic, SQLAlchemy and SQLite, with JWT bearer authentication.
+Assignment backend using Python 3.12, FastAPI, Pydantic, SQLAlchemy/SQLite,
+JWT bearer authentication, pytest, Docker and GKE. No frontend or CI/CD.
 
-The assignment covers topic-based posts, reactions, comments and post expiry,
-automated testing with pytest, Docker containerisation, and deployment to
-Google Kubernetes Engine.
+## Local setup
 
-This repository currently contains only this README. Application files, tests,
-and deployment configuration will be added in subsequent development stages.
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-dev.txt
+mkdir -p data
+export JWT_SECRET="$(python -c 'import secrets; print(secrets.token_urlsafe(48))')"
+export DATABASE_URL=sqlite:///./data/piazza.db
+python -m uvicorn app.main:app --reload
+```
 
 ## Assignment brief
 
