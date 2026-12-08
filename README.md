@@ -8,7 +8,7 @@ JWT bearer authentication, pytest, Docker and GKE. No frontend or CI/CD.
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-dev.txt
+python -m pip install -r requirements.txt
 mkdir -p data
 export JWT_SECRET="$(python -c 'import secrets; print(secrets.token_urlsafe(48))')"
 export DATABASE_URL=sqlite:///./data/piazza.db
