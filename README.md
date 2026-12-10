@@ -15,6 +15,12 @@ export DATABASE_URL=sqlite:///./data/piazza.db
 python -m uvicorn app.main:app --reload
 ```
 
+## To run test cases
+
+```sh
+python -m pytest
+```
+
 ## Assignment brief
 
 [warestack/cc - Advanced Cloud Computing assignment](https://github.com/warestack/cc/tree/main/assignment)
