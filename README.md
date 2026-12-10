@@ -21,6 +21,12 @@ python -m uvicorn app.main:app --reload
 python -m pytest
 ```
 
+## To Generate test evidence
+```sh
+set -o pipefail
+python -m pytest -v --junitxml=evidence/pytest.xml 2>&1 | tee evidence/pytest.txt
+```
+
 ## Assignment brief
 
 [warestack/cc - Advanced Cloud Computing assignment](https://github.com/warestack/cc/tree/main/assignment)

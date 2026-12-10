@@ -18,3 +18,6 @@ Added missing development-log.md to the repo.  20b2367581f56964bd4a8284f35139261
 # 2026-12-10 - Added test fixture and api test
 Added testconf (fixture) and api test to cover all the testcases (TC 1-20) required.
 updated README.md for the same.
+
+# 2026-12-10 - Generated and committed evidence for running test cases.
+Generated evidence for test cases under evidence dir.
