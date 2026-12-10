@@ -13,4 +13,8 @@ Added basic source files with the server working server and the ORM setup. a664c
 Added the API and points as defined in the API-contract.md ab78a729958b8aa1c462d0ad2e91b7e028c2906b
 
 # 2026-12-09 - Adding missing development-log.md
-Added missing development-log.md to the repo.
+Added missing development-log.md to the repo.  20b2367581f56964bd4a8284f35139261a9461fb
+
+# 2026-12-10 - Added test fixture and api test
+Added testconf (fixture) and api test to cover all the testcases (TC 1-20) required.
+updated README.md for the same.
