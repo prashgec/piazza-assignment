@@ -61,25 +61,6 @@ All names in this section are prefixed `tests/test_api.py::`.
 | Users/post/topics/reaction/comments and token survive reopening same DB | `test_data_survives_closing_and_reopening_application` |
 | Public health, docs and OpenAPI contract/security | `test_public_health_and_generated_api_documentation` |
 
-## Direct unit coverage
-
-All names are prefixed `tests/test_rules.py::`.
-
-| Requirement | Test name(s) |
-| --- | --- |
-| Microsecond expiry boundaries | `test_expiry_exact_boundary` |
-| Equivalent timezone instants | `test_expiry_compares_equivalent_timezones` |
-| Like/dislike counts including empty input | `test_reaction_count_rule` |
-| Both reaction kinds, comments excluded | `test_ranking_counts_both_reaction_types_and_ignores_comments` |
-| Newest creation wins tie | `test_ranking_tie_uses_newest_creation` |
-| Lowest integer ID wins exact tie | `test_ranking_exact_tie_uses_lowest_integer_identifier` |
-| Expired high-score exclusion | `test_ranking_excludes_expired_posts_even_with_more_reactions` |
-| Empty/all-expired ranking | `test_ranking_returns_empty_without_live_posts` |
-| Salted Argon2 hashing and verification | `test_password_hash_is_salted_and_verifies_only_correct_password` |
-| JWT expiry immediately before/at/after | `test_token_expiry_boundary` |
-| Malformed/immature signed claims | `test_invalid_signed_token_claims` |
-| Large JSON integer robustness | `test_large_numeric_expiry_cannot_crash_token_validation` |
-| Required secret, positive token lifetime, SQLite config | `test_configuration_rejects_invalid_values` |
 
 ## Isolation and interpretation
 
