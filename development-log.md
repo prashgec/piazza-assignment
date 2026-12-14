@@ -21,3 +21,6 @@ updated README.md for the same.
 
 # 2026-12-10 - Generated and committed evidence for running test cases.
 Generated evidence for test cases under evidence dir.
+
+# 2026-12-14 - Dockerfile and deployment scripts.
+Deployed the application and added deployment config.
